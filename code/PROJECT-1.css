@@ -9,9 +9,6 @@ body {
     background-color: #f4f6f8;
     color: #333;
 }
-
-
-
 header {
     display: flex;
     justify-content: space-between;
@@ -125,13 +122,6 @@ button:hover {
     margin-bottom: 15px;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 15px #00000025;
-}
-
-
-
 footer {
     background-color: #172554;
     color: white;
@@ -139,8 +129,6 @@ footer {
     padding: 20px;
     margin-top: 30px;
 }
-
-
 
 @media (max-width: 768px) {
     .product-grid {
